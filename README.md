@@ -36,7 +36,7 @@ Analyses were developed using **R (v4.2.2)** and Bioconductor packages. A list o
 
 ---
 
-Raw sequencing data (FASTQs) can be accessed via GEO: GSE318082 (ATAC-seq), GSE318083 (RNA-seq), GSE_
+Raw sequencing data (FASTQs) can be accessed via GEO: GSE318082 (ATAC-seq), GSE318083 (RNA-seq), GSE351586 (PRO-seq).
 Processed signal tracks can be viewed using the UCSC Genome Browser: https://genome.ucsc.edu/s/agulka/hg38_GM12878_BAFinh_Stimulus
 
 ---
